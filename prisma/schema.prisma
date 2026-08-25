@@ -1,0 +1,18 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  // Default: sqlite for easy local start. Set DATABASE_URL env var for Postgres.
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Level {
+  id          Int      @id @default(autoincrement())
+  name        String
+  difficulty  String
+  description String?
+  createdBy   String
+  createdAt   DateTime @default(now())
+}

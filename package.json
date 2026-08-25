@@ -1,0 +1,20 @@
+{
+  "name": "br-level-list",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "prisma": "prisma"
+  },
+  "dependencies": {
+    "next": "13.4.10",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "next-auth": "4.22.1",
+    "prisma": "4.19.0",
+    "@prisma/client": "4.19.0",
+    "axios": "1.4.0"
+  }
+}
